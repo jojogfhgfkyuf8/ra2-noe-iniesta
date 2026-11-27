@@ -1,0 +1,20 @@
+:root{
+    --color-fondo: #000000;
+    --color-boton: #000000;
+    --color-titulo: #FFFFFF;
+    --color-barra: #FFFFFF;
+    --color-bola-barra: #878787;
+    --color-boton2: #000630;
+    --color-texto-disimulado: #ffffff86;
+    --color-texto: #000000;
+    --color-recuadro: #213D51;
+    --color-recuadro-boton: #3E2151;
+
+
+    --tamaño-titulo: 6rem;
+    --tamaño-botones-navegador: 3rem;
+    --tamaño-titulos-pequeños: 2rem;
+    --tamaño-texto: 1.40rem;
+    --tamaño-titulo-formulario: 5rem;
+    --tamaño-texto-formulario: 4.5rem;
+}
