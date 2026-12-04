@@ -43,5 +43,16 @@
     --espacio-boton-enviar-x: 4rem;
 
 
-    --tipografia: Sans-serif;
+    --tipografia: sans-serif;
+
+
+    --bs-body-bg: var(--color-fondo);
+    --bs-body-color: var(--color-titulo);
+    --bs-body-font-family: var(--tipografia);
+    --bs-body-font-size: var(--tamano-texto);
+
+    --bs-primary: var(--color-boton2);
+    --bs-border-color: var(--color-recuadro);
+    --bs-border-radius: 1rem;
+    --bs-border-radius-pill: 9999px;
 }
