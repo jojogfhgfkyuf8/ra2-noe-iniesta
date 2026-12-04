@@ -12,9 +12,10 @@
 
 
     --tamaño-titulo: 6rem;
-    --tamaño-botones-navegador: 3rem;
-    --tamaño-titulos-pequeños: 2rem;
-    --tamaño-texto: 1.40rem;
+    --tamaño-botones-navegador: 4.75rem;
+    --tamaño-titulos-pequeños: 2.75rem;
+    --tamaño-numeros: 4.5rem;
+    --tamaño-texto: 2rem;
     --tamaño-titulo-formulario: 5rem;
     --tamaño-texto-formulario: 4.5rem;
 }

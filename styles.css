@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 6vw 18px; background: #edf3f8;
+       color: #19324c; font: 16px/1.55 Arial, sans-serif; }
+.tarjeta { max-width: 750px; margin: auto; padding: 42px;
+           background: white; border-radius: 18px;
+           box-shadow: 0 12px 34px #182d421c; }
+.etiqueta { color: #0061a8; font-size: 12px; font-weight: 700;
+            letter-spacing: 1.3px; }
+h1 { margin: 14px 0 4px; font-size: clamp(30px, 5vw, 46px); }
+h2 { margin: 0 0 20px; color: #39739a; font-size: 19px; }
+.contacto { font-weight: 700; }
+footer { margin-top: 35px; padding-top: 14px;
+         border-top: 1px solid #d9e2eb; color: #687a89; font-size: 13px; }
