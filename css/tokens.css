@@ -11,11 +11,37 @@
     --color-recuadro-boton: #3E2151;
 
 
-    --tamaño-titulo: 6rem;
-    --tamaño-botones-navegador: 4.75rem;
-    --tamaño-titulos-pequeños: 2.75rem;
-    --tamaño-numeros: 4.5rem;
-    --tamaño-texto: 2rem;
-    --tamaño-titulo-formulario: 5rem;
-    --tamaño-texto-formulario: 4.5rem;
+    --tamano-titulo-pagina: 4rem;
+    --tamano-navegacion: 1.625rem;
+    --tamano-titulo-tarjeta: 1.875rem;
+    --tamano-numeros: 2.25rem;
+    --tamano-texto: 1rem;
+
+    --tamano-subtitulo-formulario: 2.25rem;
+    --tamano-texto-campo: 1.25rem;
+    --tamano-boton-enviar: 1.625rem;
+
+
+    --espacio-titulo-pagina: 2rem;
+    --espacio-navegacion-contenido: 3rem;
+    --espacio-numeros-tarjeta: 4rem;
+    --espacio-entre-bloques: 3rem;
+    --espacio-interior-tarjeta: 1.5rem;
+    --espacio-titulo-texto: 0.75rem;
+    --espacio-boton-navegacion-y: 0.75rem;
+    --espacio-boton-navegacion-x: 3rem;
+
+    --espacio-navegacion-formulario: 4rem;
+    --espacio-interior-formulario-y: 3rem;
+    --espacio-interior-formulario-x: 4rem;
+    --espacio-subtitulo-campos: 3rem;
+    --espacio-entre-campos: 2rem;
+    --espacio-campos-boton: 3rem;
+    --espacio-interior-campo-y: 1rem;
+    --espacio-interior-campo-x: 1.5rem;
+    --espacio-boton-enviar-y: 1rem;
+    --espacio-boton-enviar-x: 4rem;
+
+
+    --tipografia: Sans-serif;
 }
