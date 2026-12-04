@@ -29,6 +29,28 @@
 </header>
 
 <body>
+      <main class="contenedor-principal">
+        <section class="caja-formulario" aria-labelledby="subtitulo-form">
+        <h2 id="subtitulo-form" class="subtitulo-formulario">Completa los recuadros</h2>
+
+        <form class="formulario-contacto needs-validation" novalidate>
+
+            <div class="grupo-campo">
+            <label for="nombre" class="visually-hidden">Nombre</label>
+            <input type="text" id="nombre" class="form-control campo-personalizado" placeholder="Nombre" required>
+            <div class="invalid-feedback">Por favor, introduce tu nombre.</div>
+            </div>
+
+            <div class="grupo-campo">
+            <label for="correo" class="visually-hidden">Correo</label>
+            <input type="email" id="correo" class="form-control campo-personalizado" placeholder="Correo" required>
+            <div class="invalid-feedback">Por favor, introduce un correo electrónico válido.</div>
+            </div>
+
+            <button type="submit" class="boton-enviar">Enviar</button>
+        </form>
+        </section>
+    </main>
     
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
 </body>
